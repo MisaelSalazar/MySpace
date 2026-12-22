@@ -1,0 +1,9 @@
+body{
+    background-color: #D6E3D8;
+    display: flex;
+    justify-content: center;
+}
+header{
+    width: 80%;
+    /* background-color: blue; */
+}
